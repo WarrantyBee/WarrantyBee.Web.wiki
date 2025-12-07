@@ -139,6 +139,7 @@ This module is often necessary for single-page applications to handle routing co
     -   Click `Edit...`, then `Add...`.
     -   In the "Enter the object names to select" field, type `IIS_IUSRS` and click `Check Names`, then `OK`.
     -   With `IIS_IUSRS` selected, grant `Read & execute`, `List folder contents`, and `Read` permissions. Also, add `IUSR` and grant similar permissions if necessary for anonymous authentication.
+    -   Follow the above steps to give permission to `IUSRS` 
     -   Click `OK` to apply changes.
 
 5.  **Modify Hosts File:**
