@@ -1,5 +1,12 @@
 This document provides instructions for setting up the development environment for the WarrantyBee Web Application.
 
+## API Setup
+
+The WarrantyBee Web Application relies on the WarrantyBee API for its backend functionality. Before setting up the web application, ensure you have the API set up and running locally.
+
+Please refer to the API's developer setup guide:
+[**WarrantyBee.API Developer Setup**](https://github.com/WarrantyBee/WarrantyBee.API/wiki/Developer-Setup)
+
 ## 1. Prerequisites
 
 Before you begin, ensure you have the following software installed on your system.
