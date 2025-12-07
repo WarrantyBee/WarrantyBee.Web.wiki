@@ -1,4 +1,3 @@
-
 This document provides instructions for setting up the development environment for the WarrantyBee Web Application.
 
 ## 1. Prerequisites
@@ -69,7 +68,10 @@ To start the local development server with hot-reloading:
     ```
     (Replace `your-username` with the actual repository URL)
 
-2.  **Install dependencies:**
+2.  **Download and Place `.env` File:**
+    Before proceeding, ensure you have downloaded the [`.env`](https://drive.google.com/file/d/1pOrUP7Rd-suZnelgxT-9ihcmdd9z4WZ9/view?usp=drive_link) file and placed it in the root directory of your cloned project. This file contains essential environment variables for the application to run.
+
+3.  **Install dependencies:**
     ```bash
     npm install
     ```
@@ -106,7 +108,7 @@ This module is often necessary for single-page applications to handle routing co
 1.  **Build the application for production:**
     First, ensure you have a production build of your application. In your project root, run:
     ```bash
-    npm run build
+    npm run dev-build
     ```
     This will create a `dist` folder in your project root containing the optimized build.
 
