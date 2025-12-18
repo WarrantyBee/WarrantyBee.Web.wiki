@@ -76,7 +76,7 @@ To start the local development server with hot-reloading:
     (Replace `your-username` with the actual repository URL)
 
 2.  **Download and Place `.env` File:**
-    Before proceeding, ensure you have downloaded the [`.env`](https://drive.google.com/uc?export=download&id=17MslcNLSwlfW62oCHotVaxuUYvUd4apr) file and placed it in the root directory of your cloned project. This file contains essential environment variables for the application to run.
+    Before proceeding, ensure you have downloaded the [`.env`](https://drive.google.com/uc?export=download&id=1_YdMmS9DchRh8Wgfkk0krnsn942ooLiv) file and placed it in the root directory of your cloned project. This file contains essential environment variables for the application to run.
 
 3.  **Install dependencies:**
     ```bash
